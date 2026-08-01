@@ -16,8 +16,6 @@ from tools.weather.weather_tool import WeatherTool
 
 
 
-
-
 # ===================== LLM =====================
 llm = ChatOllama(model="llama3.2:1b", temperature=0.1)
 
